@@ -1,0 +1,132 @@
+{
+  "condition": "C2_communication",
+  "consolidated": true,
+  "n": 10,
+  "source": "runs 1-6 from batch-C2 (2026-06-13); runs 7-10 from re-run (2026-06-14) after OpenRouter limit raised. Original runs 7-10 invalid (key exhausted) superseded.",
+  "c2_net_mean": 1144.9,
+  "c2_net_sd": 507.9,
+  "c1_net_mean": 578.4,
+  "mean_paired_diff": 566.5,
+  "seeds_favoring_c2": 9,
+  "seeds_favoring_c1": 1,
+  "wilcoxon": {
+    "W_plus": 54,
+    "W_minus": 1,
+    "W": 1,
+    "n": 10,
+    "p_two_sided": 0.0039,
+    "rank_biserial": 0.964
+  },
+  "per_run": [
+    {
+      "label": "C2-run01",
+      "seed": 770010,
+      "c2_net": 761,
+      "c1_net": 617,
+      "diff": 144,
+      "forageable": true,
+      "clean_start": true,
+      "gini": 0.274,
+      "run_id": "2026-06-14T03-31-28-026Z"
+    },
+    {
+      "label": "C2-run02",
+      "seed": 770017,
+      "c2_net": 1468,
+      "c1_net": 886,
+      "diff": 582,
+      "forageable": true,
+      "clean_start": true,
+      "gini": 0.188,
+      "run_id": "2026-06-14T04-02-00-885Z"
+    },
+    {
+      "label": "C2-run03",
+      "seed": 770031,
+      "c2_net": 683,
+      "c1_net": 285,
+      "diff": 398,
+      "forageable": true,
+      "clean_start": true,
+      "gini": 0.231,
+      "run_id": "2026-06-14T04-32-39-301Z"
+    },
+    {
+      "label": "C2-run04",
+      "seed": 770038,
+      "c2_net": 591,
+      "c1_net": 241,
+      "diff": 350,
+      "forageable": true,
+      "clean_start": true,
+      "gini": 0.252,
+      "run_id": "2026-06-14T05-03-16-239Z"
+    },
+    {
+      "label": "C2-run05",
+      "seed": 770045,
+      "c2_net": 1550,
+      "c1_net": 305,
+      "diff": 1245,
+      "forageable": true,
+      "clean_start": true,
+      "gini": 0.138,
+      "run_id": "2026-06-14T05-33-50-241Z"
+    },
+    {
+      "label": "C2-run06",
+      "seed": 770052,
+      "c2_net": 1877,
+      "c1_net": 752,
+      "diff": 1125,
+      "forageable": true,
+      "clean_start": true,
+      "gini": 0.262,
+      "run_id": "2026-06-14T06-04-26-276Z"
+    },
+    {
+      "label": "C2-run07",
+      "seed": 770080,
+      "c2_net": 1428,
+      "c1_net": 1163,
+      "diff": 265,
+      "forageable": true,
+      "clean_start": true,
+      "gini": 0.106,
+      "run_id": "2026-06-14T22-16-21-143Z"
+    },
+    {
+      "label": "C2-run08",
+      "seed": 770101,
+      "c2_net": 224,
+      "c1_net": 318,
+      "diff": -94,
+      "forageable": true,
+      "clean_start": true,
+      "gini": 0.271,
+      "run_id": "2026-06-14T22-47-00-643Z"
+    },
+    {
+      "label": "C2-run09",
+      "seed": 770108,
+      "c2_net": 1515,
+      "c1_net": 531,
+      "diff": 984,
+      "forageable": true,
+      "clean_start": true,
+      "gini": 0.093,
+      "run_id": "2026-06-14T23-17-34-619Z"
+    },
+    {
+      "label": "C2-run10",
+      "seed": 770115,
+      "c2_net": 1352,
+      "c1_net": 686,
+      "diff": 666,
+      "forageable": true,
+      "clean_start": true,
+      "gini": 0.099,
+      "run_id": "2026-06-14T23-48-09-606Z"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "condition": "C1",
+  "consolidated": true,
+  "source": "batch-C1-2026-06-12T10-07-21-657Z.json + clean 770045 rerun (pilot-2026-06-13T04-29-36-033Z)",
+  "note": "Canonical n=10 screened C1 baseline. Original batch run5 (770045) was dirty-start (net 686, excluded); replaced here by its clean rerun (net 305). Original batch JSON retained unchanged as the raw record.",
+  "runs_completed": 10,
+  "runs_dirty_excluded": 0,
+  "fleet_net_mean": 578.4,
+  "fleet_net_sd": 287.1,
+  "fleet_net_cv": 0.496,
+  "fleet_net_range": [
+    241,
+    1163
+  ],
+  "mean_gini": 0.31,
+  "seeds": [
+    770010,
+    770017,
+    770031,
+    770038,
+    770045,
+    770052,
+    770080,
+    770101,
+    770108,
+    770115
+  ],
+  "per_run": [
+    {
+      "run": 1,
+      "seed": 770010,
+      "label": "C1-run01",
+      "net": 617,
+      "clean_start": true,
+      "equity": {
+        "mean": 123.4,
+        "sd": 69.54,
+        "cv": 0.564,
+        "gini": 0.314
+      },
+      "run_id": "2026-06-12T05-01-50-622Z"
+    },
+    {
+      "run": 2,
+      "seed": 770017,
+      "label": "C1-run02",
+      "net": 886,
+      "clean_start": true,
+      "equity": {
+        "mean": 177.2,
+        "sd": 68.58,
+        "cv": 0.387,
+        "gini": 0.207
+      },
+      "run_id": "2026-06-12T05-32-29-873Z"
+    },
+    {
+      "run": 3,
+      "seed": 770031,
+      "label": "C1-run03",
+      "net": 285,
+      "clean_start": true,
+      "equity": {
+        "mean": 57,
+        "sd": 32.81,
+        "cv": 0.576,
+        "gini": 0.313
+      },
+      "run_id": "2026-06-12T06-03-02-836Z"
+    },
+    {
+      "run": 4,
+      "seed": 770038,
+      "label": "C1-run04",
+      "net": 241,
+      "clean_start": true,
+      "equity": {
+        "mean": 48.2,
+        "sd": 31.7,
+        "cv": 0.658,
+        "gini": 0.368
+      },
+      "run_id": "2026-06-12T06-33-38-063Z"
+    },
+    {
+      "run": 5,
+      "seed": 770045,
+      "label": "C1-run05",
+      "net": 305,
+      "clean_start": true,
+      "equity": {
+        "mean": 61,
+        "sd": 42.7,
+        "cv": 0.7,
+        "gini": 0.37
+      },
+      "run_id": "2026-06-13T04-29-36-033Z",
+      "note": "dirty 686 replaced by clean rerun 305 (2026-06-13)"
+    },
+    {
+      "run": 6,
+      "seed": 770052,
+      "label": "C1-run06",
+      "net": 752,
+      "clean_start": true,
+      "equity": {
+        "mean": 150.4,
+        "sd": 98.56,
+        "cv": 0.655,
+        "gini": 0.322
+      },
+      "run_id": "2026-06-12T07-34-38-143Z"
+    },
+    {
+      "run": 7,
+      "seed": 770080,
+      "label": "C1-run07",
+      "net": 1163,
+      "clean_start": true,
+      "equity": {
+        "mean": 232.6,
+        "sd": 45.35,
+        "cv": 0.195,
+        "gini": 0.11
+      },
+      "run_id": "2026-06-12T08-05-10-973Z"
+    },
+    {
+      "run": 8,
+      "seed": 770101,
+      "label": "C1-run08",
+      "net": 318,
+      "clean_start": true,
+      "equity": {
+        "mean": 63.6,
+        "sd": 43.03,
+        "cv": 0.677,
+        "gini": 0.377
+      },
+      "run_id": "2026-06-12T08-35-49-884Z"
+    },
+    {
+      "run": 9,
+      "seed": 770108,
+      "label": "C1-run09",
+      "net": 531,
+      "clean_start": true,
+      "equity": {
+        "mean": 106.2,
+        "sd": 94.79,
+        "cv": 0.893,
+        "gini": 0.479
+      },
+      "run_id": "2026-06-12T09-06-20-151Z"
+    },
+    {
+      "run": 10,
+      "seed": 770115,
+      "label": "C1-run10",
+      "net": 686,
+      "clean_start": true,
+      "equity": {
+        "mean": 137.2,
+        "sd": 58.83,
+        "cv": 0.429,
+        "gini": 0.238
+      },
+      "run_id": "2026-06-12T09-36-52-495Z"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "condition": "placebo_chat",
+  "consolidated": true,
+  "n": 10,
+  "source": "batch-placebo runs 1-9 (2026-06-22T07-22) + run10 770115 (2026-06-22T19-02)",
+  "placebo_net_mean": 979,
+  "placebo_net_sd": 304,
+  "placebo_net_cv": 0.311,
+  "per_run": [
+    {
+      "seed": 770010,
+      "run_id": "2026-06-22T02-34-13-764Z",
+      "placebo_net": 687,
+      "decisions": 859,
+      "efficiency": 0.7998,
+      "gini": 0.317
+    },
+    {
+      "seed": 770017,
+      "run_id": "2026-06-22T03-04-49-438Z",
+      "placebo_net": 1131,
+      "decisions": 2629,
+      "efficiency": 0.4302,
+      "gini": 0.11
+    },
+    {
+      "seed": 770031,
+      "run_id": "2026-06-22T03-35-35-704Z",
+      "placebo_net": 598,
+      "decisions": 1331,
+      "efficiency": 0.4493,
+      "gini": 0.197
+    },
+    {
+      "seed": 770038,
+      "run_id": "2026-06-22T04-06-21-722Z",
+      "placebo_net": 968,
+      "decisions": 1935,
+      "efficiency": 0.5003,
+      "gini": 0.218
+    },
+    {
+      "seed": 770045,
+      "run_id": "2026-06-22T04-37-15-119Z",
+      "placebo_net": 1194,
+      "decisions": 2449,
+      "efficiency": 0.4875,
+      "gini": 0.307
+    },
+    {
+      "seed": 770052,
+      "run_id": "2026-06-22T05-07-53-969Z",
+      "placebo_net": 1153,
+      "decisions": 1099,
+      "efficiency": 1.0491,
+      "gini": 0.307
+    },
+    {
+      "seed": 770080,
+      "run_id": "2026-06-22T05-38-33-111Z",
+      "placebo_net": 1011,
+      "decisions": 949,
+      "efficiency": 1.0653,
+      "gini": 0.243
+    },
+    {
+      "seed": 770101,
+      "run_id": "2026-06-22T06-09-08-919Z",
+      "placebo_net": 422,
+      "decisions": 945,
+      "efficiency": 0.4466,
+      "gini": 0.607
+    },
+    {
+      "seed": 770108,
+      "run_id": "2026-06-22T06-39-43-866Z",
+      "placebo_net": 1140,
+      "decisions": 1582,
+      "efficiency": 0.7206,
+      "gini": 0.292
+    },
+    {
+      "seed": 770115,
+      "run_id": "2026-06-22T19-02-06-182Z",
+      "placebo_net": 1486,
+      "decisions": 2777,
+      "efficiency": 0.5351,
+      "gini": 0.235
+    }
+  ]
+}
